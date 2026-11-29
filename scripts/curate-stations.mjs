@@ -804,6 +804,9 @@ function generateReport({ mode, totalCandidates, prefilterStats, probeResults, c
   return lines.join('\n');
 }
 
+// A station is dropped only after this many failed daily checks in a row.
+const MAX_FAILED_CHECKS = 3;
+
 async function verifyExistingCatalog() {
   const failureReasons = new Map();
   const curatedEntries = await loadCuratedEntries();
@@ -822,7 +825,9 @@ async function verifyExistingCatalog() {
 
   console.log(`Verifying ${toCheck.length} existing non-curated stations...`);
   let passedCount = curatedLive.length;
-  let failedCount = curatedEntries.length - curatedLive.length;
+  // Curated stations that failed are re-checked below through their existing catalog entry.
+  let failedCount = 0;
+  let graceCount = 0;
 
   const probed = await runWithConcurrency(toCheck, PROBE_CONCURRENCY, async (st) => {
     const urlsToTry = [st.streamUrl, ...(st.fallbackUrls || [])]
@@ -842,7 +847,16 @@ async function verifyExistingCatalog() {
     }
 
     if (!winner) {
+      // Streams blip. Keep a station through a few failed daily checks in a row
+      // before dropping it, so one bad probe can't permanently remove it.
+      const strikes = (Number(st.failedChecks) || 0) + 1;
+      if (strikes < MAX_FAILED_CHECKS) {
+        graceCount++;
+        console.warn(`Station failed check ${strikes}/${MAX_FAILED_CHECKS}, kept for now: ${st.name}`);
+        return { ...st, failedChecks: strikes };
+      }
       failedCount++;
+      console.warn(`Station removed after ${strikes} failed checks in a row: ${st.name}`);
       return null;
     }
     passedCount++;
@@ -859,6 +873,7 @@ async function verifyExistingCatalog() {
     } else {
       delete updatedStation.fallbackUrls;
     }
+    delete updatedStation.failedChecks;
     return updatedStation;
   });
 
@@ -885,7 +900,9 @@ async function verifyExistingCatalog() {
   });
   await fs.writeFile(REPORT_MD_PATH, report, 'utf8');
 
-  console.log(`Verification complete: ${validStations.length} alive (${curatedLive.length} curated), ${failedCount} removed.`);
+  console.log(
+    `Verification complete: ${validStations.length} kept (${curatedLive.length} curated, ${graceCount} on grace after a failed check), ${failedCount} removed.`
+  );
 }
 
 async function curateCatalog() {
@@ -971,7 +988,9 @@ async function curateCatalog() {
   console.log(`Fetched ${totalRawFetched} raw records -> ${candidates.length} unique candidates (probing top ${probePool.length})...`);
 
   let passedCount = curatedLive.length;
-  let failedCount = curatedEntries.length - curatedLive.length;
+  // Curated stations that failed are re-checked below through their existing catalog entry.
+  let failedCount = 0;
+  let graceCount = 0;
 
   const probed = await runWithConcurrency(probePool, PROBE_CONCURRENCY, async ({ raw, urlCandidates, cleanName, country }) => {
     let winner = null;
