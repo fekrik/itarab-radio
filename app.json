@@ -56,7 +56,7 @@
       "favicon": "./assets/favicon.png"
     },
     "extra": {
-      "catalogUrl": "https://catalog.barqlab.app/itarab-radio/stations.json"
+      "catalogUrl": "https://raw.githubusercontent.com/fekrik/itarab-radio/main/catalog/stations.json"
     }
   }
 }
