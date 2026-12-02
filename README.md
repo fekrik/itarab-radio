@@ -78,7 +78,7 @@ You can ship this Expo rewrite as an update to the existing App Store listing so
 2. `expo.extra.catalogUrl` in `app.json` is wired to:
    ```json
    "extra": {
-     "catalogUrl": "https://catalog.barqlab.app/itarab-radio/stations.json"
+     "catalogUrl": "https://raw.githubusercontent.com/fekrik/itarab-radio/main/catalog/stations.json"
    }
    ```
 3. The included GitHub Action (`.github/workflows/verify-stations.yml`) runs daily at 06:00 UTC to verify all curated and discovered streams and automatically commits updates—the mobile app checks once every 24 hours (and on pull-to-refresh) with no new App Store release needed.
