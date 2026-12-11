@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T22:22:21.710Z",
-  "stationCount": 186,
+  "updatedAt": "2026-12-11T23:14:06.366Z",
+  "stationCount": 185,
   "categories": [
     {
       "id": "tarab",
@@ -45,7 +45,7 @@
         "qatar",
         "gulf"
       ],
-      "latencyMs": 1522,
+      "latencyMs": 881,
       "featured": true
     },
     {
@@ -67,7 +67,7 @@
         "yemen",
         "sanaa"
       ],
-      "latencyMs": 495,
+      "latencyMs": 595,
       "featured": true
     },
     {
@@ -89,7 +89,7 @@
         "yemen",
         "sanaa"
       ],
-      "latencyMs": 578,
+      "latencyMs": 663,
       "featured": true
     },
     {
@@ -111,7 +111,7 @@
         "yemen",
         "aden"
       ],
-      "latencyMs": 539,
+      "latencyMs": 710,
       "featured": true
     },
     {
@@ -132,7 +132,7 @@
         "music",
         "yemen"
       ],
-      "latencyMs": 1111,
+      "latencyMs": 1378,
       "featured": true
     },
     {
@@ -153,7 +153,7 @@
         "variety",
         "yemen"
       ],
-      "latencyMs": 679,
+      "latencyMs": 770,
       "featured": true
     },
     {
@@ -174,7 +174,7 @@
         "news",
         "yemen"
       ],
-      "latencyMs": 1215,
+      "latencyMs": 1433,
       "featured": false
     },
     {
@@ -197,7 +197,7 @@
         "saudi",
         "mbc"
       ],
-      "latencyMs": 374,
+      "latencyMs": 764,
       "featured": true
     },
     {
@@ -219,7 +219,7 @@
         "mbc",
         "saudi"
       ],
-      "latencyMs": 1569,
+      "latencyMs": 1695,
       "featured": true
     },
     {
@@ -241,7 +241,7 @@
         "hits",
         "saudi"
       ],
-      "latencyMs": 457,
+      "latencyMs": 951,
       "featured": true
     },
     {
@@ -263,7 +263,7 @@
         "khaleeji",
         "uae"
       ],
-      "latencyMs": 2334,
+      "latencyMs": 2559,
       "featured": true
     },
     {
@@ -284,7 +284,7 @@
         "variety",
         "qatar"
       ],
-      "latencyMs": 1006,
+      "latencyMs": 1572,
       "featured": true
     },
     {
@@ -306,7 +306,7 @@
         "talk",
         "uae"
       ],
-      "latencyMs": 797,
+      "latencyMs": 1042,
       "featured": true
     },
     {
@@ -328,7 +328,29 @@
         "bbc",
         "talk"
       ],
-      "latencyMs": 1442,
+      "latencyMs": 2209,
+      "featured": true
+    },
+    {
+      "id": "curated-intl-monte-carlo",
+      "name": "Monte Carlo Doualiya مونت كارلو الدولية",
+      "countryCode": "INTL",
+      "country": "Pan-Arab / International",
+      "countryAr": "عربي دولي",
+      "flag": "🌍",
+      "category": "news",
+      "streamUrl": "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3",
+      "codec": "MP3",
+      "bitrate": 128,
+      "isHls": false,
+      "logoUrl": null,
+      "tags": [
+        "arabic",
+        "news",
+        "talk",
+        "monte carlo"
+      ],
+      "latencyMs": 2659,
       "featured": true
     },
     {
@@ -350,7 +372,7 @@
         "aljazeera",
         "qatar"
       ],
-      "latencyMs": 787,
+      "latencyMs": 1031,
       "featured": true,
       "fallbackUrls": [
         "https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8"
@@ -375,7 +397,7 @@
         "egypt",
         "pop"
       ],
-      "latencyMs": 1612,
+      "latencyMs": 1727,
       "featured": true
     },
     {
@@ -397,7 +419,7 @@
         "classics",
         "egypt"
       ],
-      "latencyMs": 1632,
+      "latencyMs": 1677,
       "featured": true
     },
     {
@@ -419,7 +441,7 @@
         "fairuz",
         "lebanon"
       ],
-      "latencyMs": 1800,
+      "latencyMs": 1764,
       "featured": true,
       "fallbackUrls": [
         "https://stream.zeno.fm/9vrahqqfuuhvv"
@@ -443,7 +465,7 @@
         "music",
         "lebanon"
       ],
-      "latencyMs": 1481,
+      "latencyMs": 1687,
       "featured": true
     },
     {
@@ -464,7 +486,7 @@
         "tarab",
         "palestine"
       ],
-      "latencyMs": 978,
+      "latencyMs": 777,
       "featured": true
     },
     {
@@ -485,31 +507,8 @@
         "tarab",
         "tunisia"
       ],
-      "latencyMs": 1631,
+      "latencyMs": 1636,
       "featured": true
-    },
-    {
-      "id": "curated-intl-monte-carlo",
-      "name": "Monte Carlo Doualiya مونت كارلو الدولية",
-      "countryCode": "INTL",
-      "country": "Pan-Arab / International",
-      "countryAr": "عربي دولي",
-      "flag": "🌍",
-      "category": "news",
-      "streamUrl": "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3",
-      "codec": "MP3",
-      "bitrate": 128,
-      "isHls": false,
-      "logoUrl": null,
-      "tags": [
-        "arabic",
-        "news",
-        "talk",
-        "monte carlo"
-      ],
-      "latencyMs": 2146,
-      "featured": true,
-      "failedChecks": 1
     },
     {
       "id": "26c23dc4-1b31-473c-a9c4-746d9c7ae77b",
@@ -529,7 +528,7 @@
         "tarab",
         "oldies"
       ],
-      "latencyMs": 980
+      "latencyMs": 1431
     },
     {
       "id": "3418b9dd-2eb9-465f-a712-98a2aa408067",
@@ -549,7 +548,7 @@
         "tarab",
         "fairuz"
       ],
-      "latencyMs": 62
+      "latencyMs": 112
     },
     {
       "id": "2067f466-399f-440b-9b32-70d8832eb46b",
@@ -570,7 +569,7 @@
         "moroccan",
         "oriental"
       ],
-      "latencyMs": 902
+      "latencyMs": 720
     },
     {
       "id": "b444dadd-28b2-4dcb-84f2-3e2b73094f24",
@@ -593,8 +592,7 @@
         "beirut",
         "dabke"
       ],
-      "latencyMs": 683,
-      "failedChecks": 1
+      "latencyMs": 803
     },
     {
       "id": "39215908-b5f6-40d9-875c-57248dfe314a",
@@ -614,7 +612,7 @@
         "music",
         "pop"
       ],
-      "latencyMs": 868
+      "latencyMs": 1484
     },
     {
       "id": "5769fe09-56d6-11e8-b0ce-52543be04c81",
@@ -633,7 +631,7 @@
         "arabic",
         "music"
       ],
-      "latencyMs": 1800
+      "latencyMs": 1948
     },
     {
       "id": "ac0d65b9-a656-4d0e-a6a5-f4b78770a05f",
@@ -653,7 +651,7 @@
         "music",
         "pop"
       ],
-      "latencyMs": 843
+      "latencyMs": 1374
     },
     {
       "id": "b019fb4e-adfd-43a9-a00d-68e086e0b06f",
@@ -672,7 +670,7 @@
         "arabic",
         "music"
       ],
-      "latencyMs": 966
+      "latencyMs": 1428
     },
     {
       "id": "bc1e8eb3-a94e-48d7-892a-e790a1599b60",
@@ -695,7 +693,7 @@
         "iraq radio",
         "sumer"
       ],
-      "latencyMs": 209
+      "latencyMs": 242
     },
     {
       "id": "702da7ed-b420-46ee-a962-6e59348fbe6e",
@@ -715,7 +713,7 @@
         "music",
         "80's"
       ],
-      "latencyMs": 1246
+      "latencyMs": 1631
     },
     {
       "id": "b1d17829-6522-481b-bb5c-839c3fd44353",
@@ -735,7 +733,7 @@
         "music",
         "arabic music"
       ],
-      "latencyMs": 1265
+      "latencyMs": 1760
     },
     {
       "id": "8dad4ff4-2ae8-4fba-b379-c964f6ae9f4a",
@@ -757,7 +755,7 @@
         "hits",
         "pop"
       ],
-      "latencyMs": 596
+      "latencyMs": 632
     },
     {
       "id": "6a11c952-ea0c-4887-99a3-96b0139ee3fc",
@@ -780,7 +778,7 @@
         "rap",
         "rap hiphop rnb"
       ],
-      "latencyMs": 680
+      "latencyMs": 634
     },
     {
       "id": "17e85b1e-1eaf-465e-8753-4178e605f7b9",
@@ -802,7 +800,7 @@
         "hits",
         "pop"
       ],
-      "latencyMs": 1293
+      "latencyMs": 1775
     },
     {
       "id": "a0357a8d-b426-4e35-8d34-3fdd1f17115b",
@@ -825,7 +823,7 @@
         "radio amazigh",
         "radio atbir"
       ],
-      "latencyMs": 1368
+      "latencyMs": 1780
     },
     {
       "id": "7defb860-5ce0-481d-a827-1330c6611686",
@@ -844,7 +842,7 @@
         "arabic",
         "music"
       ],
-      "latencyMs": 1192
+      "latencyMs": 1490
     },
     {
       "id": "fc9b8946-0044-4ed6-ab99-80082e0fa33b",
@@ -867,7 +865,7 @@
         "oriental",
         "variety"
       ],
-      "latencyMs": 1828
+      "latencyMs": 2145
     },
     {
       "id": "eec68cdb-9fde-4a44-81d1-4e752f05fdf5",
@@ -890,7 +888,7 @@
         "local programming",
         "variety"
       ],
-      "latencyMs": 1147
+      "latencyMs": 1531
     },
     {
       "id": "26eb1c40-f314-4976-8969-a70d1fcce1fc",
@@ -912,7 +910,7 @@
         "arabic songs",
         "muscat"
       ],
-      "latencyMs": 1927
+      "latencyMs": 2071
     },
     {
       "id": "09429fd2-e1c0-4f38-ad9a-c4935e466e0f",
@@ -933,7 +931,7 @@
         "arabic hits",
         "arabic music"
       ],
-      "latencyMs": 2508
+      "latencyMs": 2554
     },
     {
       "id": "5a23e61f-3313-469d-9346-b07b63ca5b2b",
@@ -952,7 +950,7 @@
         "arabic",
         "music"
       ],
-      "latencyMs": 2512
+      "latencyMs": 2928
     },
     {
       "id": "3537590f-8d22-40b9-82d8-cd7dd1a5de44",
@@ -974,7 +972,7 @@
         "morocco",
         "star"
       ],
-      "latencyMs": 1218
+      "latencyMs": 1869
     },
     {
       "id": "a7d59f39-4ca5-48b6-a98b-52c171d3dd00",
@@ -996,7 +994,7 @@
         "pop",
         "top 40"
       ],
-      "latencyMs": 1238
+      "latencyMs": 1578
     },
     {
       "id": "6a329c2f-af42-4224-83b4-13358dbe5db5",
@@ -1018,7 +1016,7 @@
         "egyptian songs",
         "اغاني كلاسيكيه"
       ],
-      "latencyMs": 707
+      "latencyMs": 1142
     },
     {
       "id": "ee24e505-e4e1-4a52-b036-544358008808",
@@ -1040,7 +1038,7 @@
         "radio maroc",
         "radio marocaine"
       ],
-      "latencyMs": 1156
+      "latencyMs": 1618
     },
     {
       "id": "a9d04fb3-fd0e-4dbd-877e-5dd2d5d6e618",
@@ -1063,7 +1061,7 @@
         "la voix de l'espoir",
         "maroc"
       ],
-      "latencyMs": 753
+      "latencyMs": 1109
     },
     {
       "id": "9121aa97-ef1e-11e8-a471-52543be04c81",
@@ -1082,7 +1080,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 225
+      "latencyMs": 154
     },
     {
       "id": "244cf1a8-52d8-4e26-bf23-821a21129bbf",
@@ -1101,7 +1099,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 1037
+      "latencyMs": 589
     },
     {
       "id": "6b77cd64-68ef-4984-91ec-9b7e77a26eda",
@@ -1124,7 +1122,7 @@
         "local programming",
         "talk"
       ],
-      "latencyMs": 404
+      "latencyMs": 450
     },
     {
       "id": "075e5897-3bb9-4eaf-a418-ebdd7cba957e",
@@ -1143,7 +1141,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 1007
+      "latencyMs": 1008
     },
     {
       "id": "2c260d07-110c-473c-8a7f-df4b937b31a8",
@@ -1165,7 +1163,7 @@
         "education",
         "talk"
       ],
-      "latencyMs": 1446
+      "latencyMs": 2077
     },
     {
       "id": "98688060-6cbe-4f73-be94-da8d8efc2ead",
@@ -1186,7 +1184,7 @@
         "news talk",
         "world news"
       ],
-      "latencyMs": 1085
+      "latencyMs": 1079
     },
     {
       "id": "580ad1c6-4027-4a38-9e94-97f306d4c7bc",
@@ -1205,7 +1203,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 1368
+      "latencyMs": 1039
     },
     {
       "id": "78fe4c57-8bfd-481b-a368-292581e4f6f5",
@@ -1225,7 +1223,7 @@
         "news",
         "music، talk"
       ],
-      "latencyMs": 1670
+      "latencyMs": 1907
     },
     {
       "id": "d706e494-cd28-46ad-ac79-ca49aa0f1a9f",
@@ -1244,7 +1242,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 964
+      "latencyMs": 1250
     },
     {
       "id": "04e50d31-07d9-4e6a-927a-b22fb034eb3c",
@@ -1264,7 +1262,7 @@
         "news",
         "entertainment"
       ],
-      "latencyMs": 2195
+      "latencyMs": 2278
     },
     {
       "id": "5d9e440c-d634-4473-b56c-8f505ed33302",
@@ -1283,7 +1281,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 984
+      "latencyMs": 1285
     },
     {
       "id": "aafa806b-e43e-4b96-8502-7b34f67cd450",
@@ -1306,7 +1304,7 @@
         "local talk",
         "talk radio"
       ],
-      "latencyMs": 1082
+      "latencyMs": 1354
     },
     {
       "id": "a481fed1-b46b-44da-9f9b-cc5c4820189b",
@@ -1325,7 +1323,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 2398
+      "latencyMs": 2729
     },
     {
       "id": "050966be-de77-49f0-bad9-6ef200d219f3",
@@ -1347,7 +1345,7 @@
         "music",
         "pop"
       ],
-      "latencyMs": 982
+      "latencyMs": 1647
     },
     {
       "id": "05a799c5-4864-412e-a146-4ecea577b4b0",
@@ -1366,7 +1364,7 @@
         "arabic",
         "news"
       ],
-      "latencyMs": 6203
+      "latencyMs": 3746
     },
     {
       "id": "05fb8b90-3826-4719-b309-0ea5112a4921",
@@ -1387,7 +1385,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1465
+      "latencyMs": 2118
     },
     {
       "id": "ebbd977c-e0a9-4650-8c3b-9d97b37988a8",
@@ -1408,7 +1406,7 @@
         "الموسيقى العربية",
         "طرب"
       ],
-      "latencyMs": 1327
+      "latencyMs": 1822
     },
     {
       "id": "06d8af5e-3f5a-4473-8f71-8343140a938f",
@@ -1429,7 +1427,7 @@
         "international",
         "local radio"
       ],
-      "latencyMs": 1774
+      "latencyMs": 2015
     },
     {
       "id": "92719b50-e730-4ffe-bdaf-d2104c973d02",
@@ -1450,8 +1448,7 @@
         "entertainment",
         "local news"
       ],
-      "latencyMs": 4296,
-      "failedChecks": 1
+      "latencyMs": 2960
     },
     {
       "id": "7e64ec2c-d22b-4691-b88a-69456fe02d7c",
@@ -1471,7 +1468,7 @@
         "news",
         "tolk"
       ],
-      "latencyMs": 921
+      "latencyMs": 345
     },
     {
       "id": "22f064ab-be27-4e6e-8f34-8d6509c97007",
@@ -1492,7 +1489,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 2113
+      "latencyMs": 2243
     },
     {
       "id": "c9802580-7f04-46ea-be34-d8d0b98e8710",
@@ -1512,7 +1509,7 @@
         "news",
         "international news"
       ],
-      "latencyMs": 4992
+      "latencyMs": 3919
     },
     {
       "id": "e3ecb332-be77-4641-9b52-39cb4e79e042",
@@ -1535,7 +1532,7 @@
         "paris",
         "radio maghreb"
       ],
-      "latencyMs": 4737
+      "latencyMs": 4311
     },
     {
       "id": "c6c77aaf-e899-463d-a9f5-a556180a4f82",
@@ -1556,7 +1553,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 2258
+      "latencyMs": 2383
     },
     {
       "id": "38ba2533-565e-4ebf-a76b-4498d6ce1203",
@@ -1577,7 +1574,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 2240
+      "latencyMs": 2345
     },
     {
       "id": "29e75334-77df-4a21-bce3-258197bfbb18",
@@ -1598,7 +1595,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 2462
+      "latencyMs": 2736
     },
     {
       "id": "368ef657-f8b5-47ce-b578-337e401cc744",
@@ -1617,7 +1614,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 226
+      "latencyMs": 242
     },
     {
       "id": "2ca459a9-367a-4184-a14b-9a0f67f7ad5c",
@@ -1636,7 +1633,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 525
+      "latencyMs": 496
     },
     {
       "id": "763cd182-7216-4830-b39a-3258e2422a78",
@@ -1655,7 +1652,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 3529
+      "latencyMs": 2810
     },
     {
       "id": "e5619870-9002-4b2c-9f0f-a6e6664a40dd",
@@ -1674,7 +1671,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 52
+      "latencyMs": 113
     },
     {
       "id": "688986ac-3229-4adc-a96c-fcfe079328fe",
@@ -1693,7 +1690,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 41
+      "latencyMs": 116
     },
     {
       "id": "f483fc26-d6c7-4d16-8b81-03e4e8683643",
@@ -1712,7 +1709,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2971
+      "latencyMs": 2492
     },
     {
       "id": "0b6caf55-392b-470e-84fd-db518a9cadc1",
@@ -1731,7 +1728,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 3280
+      "latencyMs": 2720
     },
     {
       "id": "89a65395-9af4-4c9d-9300-d765029785e8",
@@ -1750,7 +1747,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 3167
+      "latencyMs": 1990
     },
     {
       "id": "3b20727f-de34-40b3-84ba-f7ba1ed9821b",
@@ -1770,7 +1767,7 @@
         "variety",
         "ilstations"
       ],
-      "latencyMs": 3161
+      "latencyMs": 2329
     },
     {
       "id": "9637cdcf-0601-11e8-ae97-52543be04c81",
@@ -1790,7 +1787,7 @@
         "variety",
         "eurodance"
       ],
-      "latencyMs": 2457
+      "latencyMs": 1733
     },
     {
       "id": "d275b356-1068-4012-a46a-46e340e12ab9",
@@ -1809,7 +1806,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2812
+      "latencyMs": 2178
     },
     {
       "id": "961e4e29-0601-11e8-ae97-52543be04c81",
@@ -1828,7 +1825,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2995
+      "latencyMs": 2028
     },
     {
       "id": "d241e555-9691-46fb-bbe2-7573b6d14e4d",
@@ -1847,7 +1844,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 4038
+      "latencyMs": 2943
     },
     {
       "id": "df4fc0be-f064-41fc-9b3e-d729f0a8fa1c",
@@ -1866,7 +1863,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2770
+      "latencyMs": 1746
     },
     {
       "id": "e2d75665-c4a9-4433-b953-3a5346ae5fb6",
@@ -1888,7 +1885,7 @@
         "film",
         "movie"
       ],
-      "latencyMs": 3307
+      "latencyMs": 2214
     },
     {
       "id": "27db183f-6aaa-421d-885f-786b172c5b9c",
@@ -1907,7 +1904,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2819
+      "latencyMs": 1821
     },
     {
       "id": "cd5a924a-29a6-4114-84ef-8effa816cfa7",
@@ -1927,7 +1924,7 @@
         "variety",
         "various"
       ],
-      "latencyMs": 389
+      "latencyMs": 452
     },
     {
       "id": "7eb9e8cd-bf7f-4bcc-afe2-3f56608911e6",
@@ -1947,7 +1944,7 @@
         "variety",
         "romance"
       ],
-      "latencyMs": 2573
+      "latencyMs": 1704
     },
     {
       "id": "fa5ae1db-2562-433b-9bcb-10a4165b5a89",
@@ -1966,7 +1963,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2789
+      "latencyMs": 1716
     },
     {
       "id": "2f91a94c-c986-4799-8553-2258069628c6",
@@ -1985,7 +1982,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2563
+      "latencyMs": 1728
     },
     {
       "id": "701b70e7-2126-4b4b-b1db-ea5295b43bfe",
@@ -2004,7 +2001,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 41
+      "latencyMs": 129
     },
     {
       "id": "30a739aa-0ef2-484c-a45a-4be7fbcb9603",
@@ -2025,7 +2022,7 @@
         "radio drama",
         "radiodrama"
       ],
-      "latencyMs": 39
+      "latencyMs": 129
     },
     {
       "id": "360b1f57-2534-11e9-a80b-52543be04c81",
@@ -2044,7 +2041,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2729
+      "latencyMs": 1900
     },
     {
       "id": "12a6599c-f8bf-47c6-9f92-19b2dd189ebb",
@@ -2063,7 +2060,8 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2483
+      "latencyMs": 2483,
+      "failedChecks": 1
     },
     {
       "id": "07f54ac3-ef7d-4d27-9466-1a5fafcc5130",
@@ -2082,7 +2080,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2579
+      "latencyMs": 2590
     },
     {
       "id": "7bcabdad-dc4e-4a92-a935-30289f8ce368",
@@ -2101,7 +2099,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2276
+      "latencyMs": 2596
     },
     {
       "id": "24718db6-7ced-4a28-a7de-e0c09eeb0095",
@@ -2120,7 +2118,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2562
+      "latencyMs": 1936
     },
     {
       "id": "38bb16a5-7996-442d-a03f-3cccf0aa8bb7",
@@ -2139,7 +2137,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1960
+      "latencyMs": 2073
     },
     {
       "id": "261a7a31-985c-4561-9bc3-fa3b35d3a3ab",
@@ -2158,7 +2156,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1554
+      "latencyMs": 1501
     },
     {
       "id": "d120bfd3-1326-4685-91e8-08e5f410a75e",
@@ -2177,7 +2175,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1466
+      "latencyMs": 1457
     },
     {
       "id": "cfc5906d-682e-4735-8d35-24c9b4b0e1d2",
@@ -2196,7 +2194,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 41
+      "latencyMs": 1478
     },
     {
       "id": "90820569-1212-4a17-a61c-71280abd15a2",
@@ -2215,7 +2213,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1983
+      "latencyMs": 2352
     },
     {
       "id": "a4cc08fb-cfad-41a4-9672-9a710542f612",
@@ -2234,7 +2232,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1608
+      "latencyMs": 1642
     },
     {
       "id": "0b300680-fb8d-4a73-a05b-76f669cd8881",
@@ -2255,7 +2253,7 @@
         "bahrain",
         "bahrain fm 93.3"
       ],
-      "latencyMs": 1844
+      "latencyMs": 2114
     },
     {
       "id": "69459a0b-9f41-4f97-a54d-561e5e077442",
@@ -2274,7 +2272,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 824
+      "latencyMs": 656
     },
     {
       "id": "bd561679-5317-4a66-8393-c6f06970792d",
@@ -2293,7 +2291,8 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1709
+      "latencyMs": 1709,
+      "failedChecks": 1
     },
     {
       "id": "5b074abe-974b-4065-87ee-27dc8612edbe",
@@ -2312,7 +2311,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1716
+      "latencyMs": 2576
     },
     {
       "id": "80342280-d3f9-4d61-8443-d3e415e89fb4",
@@ -2331,27 +2330,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1771
-    },
-    {
-      "id": "8cd9d640-ed84-4584-82e2-36567c23249b",
-      "name": "Ajyal - Palestine",
-      "countryCode": "PS",
-      "country": "Palestine",
-      "countryAr": "فلسطين",
-      "flag": "🇵🇸",
-      "category": "variety",
-      "streamUrl": "https://streamer.mada.ps:8208/ajyal",
-      "codec": "MP3",
-      "bitrate": 128,
-      "isHls": false,
-      "logoUrl": null,
-      "tags": [
-        "arabic",
-        "variety"
-      ],
-      "latencyMs": 2914,
-      "failedChecks": 2
+      "latencyMs": 2710
     },
     {
       "id": "cb9d0283-160c-40a6-8322-f59f90bc3975",
@@ -2373,7 +2352,7 @@
         "culture",
         "independent"
       ],
-      "latencyMs": 1616
+      "latencyMs": 1989
     },
     {
       "id": "9793ba8c-91b0-4109-b053-d88a29bc2672",
@@ -2393,7 +2372,7 @@
         "variety",
         "sudanese varieties radio"
       ],
-      "latencyMs": 51
+      "latencyMs": 115
     },
     {
       "id": "bd4c6426-6d27-42a9-a1d1-d0084cba5138",
@@ -2412,7 +2391,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1905
+      "latencyMs": 2770
     },
     {
       "id": "7fcb9e0d-803e-4c4a-8c50-a7679084546d",
@@ -2432,7 +2411,7 @@
         "variety",
         "world middle east"
       ],
-      "latencyMs": 1186
+      "latencyMs": 1649
     },
     {
       "id": "067ee4b5-2d94-4888-8eb4-cc5b17da1fff",
@@ -2451,7 +2430,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1868
+      "latencyMs": 2039
     },
     {
       "id": "93a0d452-a064-4ddb-b0f2-eec75693acfb",
@@ -2470,7 +2449,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1498
+      "latencyMs": 2089
     },
     {
       "id": "0352d949-cfe9-4c89-8540-00069791b5d6",
@@ -2489,7 +2468,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 3599
+      "latencyMs": 3981
     },
     {
       "id": "f221e5e9-8d01-4906-bd6b-2e8985dbbea7",
@@ -2509,7 +2488,7 @@
         "variety",
         "rhb"
       ],
-      "latencyMs": 1016
+      "latencyMs": 1491
     },
     {
       "id": "38ebb90e-1fce-4884-9d60-98dab8fc4520",
@@ -2529,7 +2508,7 @@
         "variety",
         "misic"
       ],
-      "latencyMs": 1016
+      "latencyMs": 1483
     },
     {
       "id": "b982c5dc-a5f6-4319-834f-4145127e068a",
@@ -2548,7 +2527,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1811
+      "latencyMs": 1970
     },
     {
       "id": "a5acbf43-ebe5-41b9-aba0-a21388484e39",
@@ -2567,7 +2546,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2064
+      "latencyMs": 2660
     },
     {
       "id": "ed186ea7-ac3e-47f5-bf33-99fbb15ffc86",
@@ -2587,7 +2566,7 @@
         "variety",
         "local radio"
       ],
-      "latencyMs": 117
+      "latencyMs": 160
     },
     {
       "id": "bd84b392-7ca7-486e-9a84-585a7f2c16af",
@@ -2606,7 +2585,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1240
+      "latencyMs": 1203
     },
     {
       "id": "5e489ee4-30fe-4933-a0b8-3d739a866d30",
@@ -2629,7 +2608,7 @@
         "90's",
         "oldies"
       ],
-      "latencyMs": 2143
+      "latencyMs": 2509
     },
     {
       "id": "17f0a0b9-ee71-4681-9fc9-7d0823cb6fb4",
@@ -2650,7 +2629,7 @@
         "debates y deportes",
         "noticias"
       ],
-      "latencyMs": 2448
+      "latencyMs": 2332
     },
     {
       "id": "feddd190-e5ff-4a0a-93c2-90068dd04608",
@@ -2669,7 +2648,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1597
+      "latencyMs": 1375
     },
     {
       "id": "becb9c74-b124-4c1f-a0dc-ad91ae395978",
@@ -2688,7 +2667,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1935
+      "latencyMs": 1995
     },
     {
       "id": "948f53ca-9253-4383-8339-83aea217ec17",
@@ -2707,7 +2686,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1491
+      "latencyMs": 1748
     },
     {
       "id": "e313b22d-afdd-4265-94da-1081e30a3e26",
@@ -2726,7 +2705,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1820
+      "latencyMs": 1999
     },
     {
       "id": "76e40aad-e677-4eb5-a2a5-8fac3e51e1ae",
@@ -2746,7 +2725,7 @@
         "variety",
         "religious"
       ],
-      "latencyMs": 1868
+      "latencyMs": 1691
     },
     {
       "id": "3ca6ceb6-c394-4b44-b151-6f5add5cd100",
@@ -2768,7 +2747,7 @@
         "noticias"
       ],
       "latencyMs": 2457,
-      "failedChecks": 1
+      "failedChecks": 2
     },
     {
       "id": "52691bbc-72f0-4b1c-93f0-2a0fd13d9018",
@@ -2788,7 +2767,7 @@
         "variety",
         "mix"
       ],
-      "latencyMs": 1308
+      "latencyMs": 1285
     },
     {
       "id": "9f2d0bd8-689a-425f-8456-7ed239d6990e",
@@ -2808,7 +2787,7 @@
         "variety",
         "arabic songs"
       ],
-      "latencyMs": 61
+      "latencyMs": 134
     },
     {
       "id": "f71a3519-72a7-4d22-96d7-c54f2d2c31d6",
@@ -2829,7 +2808,7 @@
         "dance",
         "edm"
       ],
-      "latencyMs": 1423
+      "latencyMs": 117
     },
     {
       "id": "e68ac2a4-9abc-4eea-a390-b0426864e503",
@@ -2848,7 +2827,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2347
+      "latencyMs": 1435
     },
     {
       "id": "f2bce1ef-81b1-41cd-9052-8d3213ae2031",
@@ -2868,7 +2847,7 @@
         "news",
         "national radio"
       ],
-      "latencyMs": 2089
+      "latencyMs": 1824
     },
     {
       "id": "2bff5955-3a88-46cd-92e9-57033683a7f0",
@@ -2889,7 +2868,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 185
+      "latencyMs": 196
     },
     {
       "id": "5c9aa341-31f9-4c76-a5b8-aea612006ff9",
@@ -2911,7 +2890,8 @@
         "folk",
         "pop"
       ],
-      "latencyMs": 2560
+      "latencyMs": 2560,
+      "failedChecks": 1
     },
     {
       "id": "2eb104a6-a4a7-427e-a171-40836325624a",
@@ -2930,7 +2910,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1838
+      "latencyMs": 1971
     },
     {
       "id": "5d0a7faa-25c4-4385-9d9e-aa4e89213c6f",
@@ -2953,7 +2933,7 @@
         "marrakech",
         "morocco"
       ],
-      "latencyMs": 1973
+      "latencyMs": 1823
     },
     {
       "id": "5f344328-0823-42fa-b2c5-39375543bbee",
@@ -2974,7 +2954,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 142
+      "latencyMs": 202
     },
     {
       "id": "48976256-27d8-4364-81fe-68757078dce2",
@@ -2994,7 +2974,7 @@
         "music",
         "islam music"
       ],
-      "latencyMs": 335
+      "latencyMs": 627
     },
     {
       "id": "6551c8a6-c2e5-48d4-8dd0-21af391f205d",
@@ -3014,7 +2994,7 @@
         "variety",
         "arab"
       ],
-      "latencyMs": 1242
+      "latencyMs": 1520
     },
     {
       "id": "3a2be197-6831-4db2-9e4e-0208b714e738",
@@ -3035,7 +3015,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 121
+      "latencyMs": 219
     },
     {
       "id": "13f7e33d-2b28-4c73-9634-e49ee2c0ae99",
@@ -3055,7 +3035,7 @@
         "music",
         "world music"
       ],
-      "latencyMs": 2772
+      "latencyMs": 3085
     },
     {
       "id": "d9bbea87-9051-45cb-abe6-8992a7a76cf1",
@@ -3078,7 +3058,7 @@
         "fda",
         "health"
       ],
-      "latencyMs": 1619
+      "latencyMs": 2361
     },
     {
       "id": "cc6747c6-64ff-4ac3-88f5-08791402ad5e",
@@ -3099,7 +3079,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 211
+      "latencyMs": 209
     },
     {
       "id": "d1c087ac-267a-425e-8dc5-6ba4644e5249",
@@ -3120,7 +3100,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1539
+      "latencyMs": 1780
     },
     {
       "id": "4987accb-73cd-4571-b5da-1f341f7255f8",
@@ -3139,7 +3119,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2010
+      "latencyMs": 2048
     },
     {
       "id": "ea1c2e79-8c0a-4873-b8a4-260a9d364c68",
@@ -3158,7 +3138,7 @@
         "arabic",
         "music"
       ],
-      "latencyMs": 1686
+      "latencyMs": 1711
     },
     {
       "id": "f622d310-df86-4ffb-850e-4941e364c22b",
@@ -3177,7 +3157,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1759
+      "latencyMs": 2211
     },
     {
       "id": "9f26b055-db67-447a-81e6-ddb5c8c40dc3",
@@ -3198,7 +3178,7 @@
         "culture",
         "music"
       ],
-      "latencyMs": 42
+      "latencyMs": 132
     },
     {
       "id": "8efd6d38-d14b-4a09-853c-10df4d012de7",
@@ -3219,7 +3199,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 134
+      "latencyMs": 178
     },
     {
       "id": "1caeea47-6bee-411a-aa51-d11f172b9e4e",
@@ -3240,7 +3220,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1707
+      "latencyMs": 2107
     },
     {
       "id": "1fa1ad84-e008-4af2-9a61-1b37daeb34ff",
@@ -3261,7 +3241,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1743
+      "latencyMs": 2199
     },
     {
       "id": "4caa43a0-ed29-44f4-bb5d-47042a46c6c4",
@@ -3281,7 +3261,7 @@
         "news",
         "local radio"
       ],
-      "latencyMs": 195
+      "latencyMs": 216
     },
     {
       "id": "3755cc7b-1da6-40f7-b618-5a8a6f82490f",
@@ -3303,7 +3283,7 @@
         "folk",
         "talk"
       ],
-      "latencyMs": 1827
+      "latencyMs": 2342
     },
     {
       "id": "7f20b1bf-091a-4f2e-a1fc-4a1f87227ee3",
@@ -3323,7 +3303,7 @@
         "variety",
         "world middle east"
       ],
-      "latencyMs": 285
+      "latencyMs": 470
     },
     {
       "id": "a1887b6d-dee2-48be-8770-cbdef7951a3e",
@@ -3344,7 +3324,7 @@
         "culture",
         "music"
       ],
-      "latencyMs": 1879
+      "latencyMs": 2356
     },
     {
       "id": "279b39aa-6e80-4e2a-bb3f-f68f8cf9b6c8",
@@ -3365,7 +3345,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1871
+      "latencyMs": 2439
     },
     {
       "id": "1b78d198-f777-46a5-8797-8bb023de8db5",
@@ -3386,7 +3366,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 2012
+      "latencyMs": 2342
     },
     {
       "id": "60044cf2-2d50-40e8-a4c6-be956bc3e74a",
@@ -3407,7 +3387,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1907
+      "latencyMs": 2088
     },
     {
       "id": "7d3a9ce0-e63b-4518-b8cf-c0513727c376",
@@ -3428,7 +3408,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1926
+      "latencyMs": 2096
     },
     {
       "id": "2a972250-15f4-426c-8eae-f282a3dde53f",
@@ -3449,7 +3429,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 121
+      "latencyMs": 159
     },
     {
       "id": "aa7e35fb-8b75-425f-8710-3cbd64eefd7d",
@@ -3470,7 +3450,7 @@
         "local",
         "music"
       ],
-      "latencyMs": 1680
+      "latencyMs": 2100
     },
     {
       "id": "5e4a8b51-500a-4f3d-84fc-24c2d358f242",
@@ -3489,7 +3469,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1835
+      "latencyMs": 2136
     },
     {
       "id": "b9e8c4bc-72e7-4bdd-bbe8-4267fc7874e0",
@@ -3510,7 +3490,7 @@
         "talk",
         "tunisia"
       ],
-      "latencyMs": 1839
+      "latencyMs": 2091
     },
     {
       "id": "06236334-a972-436b-bb36-7f0c91765520",
@@ -3531,7 +3511,7 @@
         "talk",
         "tunisia"
       ],
-      "latencyMs": 2016
+      "latencyMs": 2628
     },
     {
       "id": "55fe42e3-74dc-4a71-80e3-87ac0d0f8a6b",
@@ -3553,7 +3533,7 @@
         "education",
         "talk"
       ],
-      "latencyMs": 1634
+      "latencyMs": 1690
     },
     {
       "id": "f192a296-1fbc-4a7c-ab8f-d09221f4a3b6",
@@ -3574,7 +3554,7 @@
         "pop",
         "top40"
       ],
-      "latencyMs": 2088
+      "latencyMs": 2435
     },
     {
       "id": "e266ecb9-493b-40b7-8cc7-4ccff9a75665",
@@ -3597,7 +3577,7 @@
         "orthodox church",
         "orthodoxy"
       ],
-      "latencyMs": 1891
+      "latencyMs": 1844
     },
     {
       "id": "20b25ce0-3d92-43f8-9b99-d2c5b47baf26",
@@ -3616,7 +3596,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2013
+      "latencyMs": 2215
     },
     {
       "id": "7952740a-c6b3-4bd0-8db6-3728c1a94a2d",
@@ -3639,7 +3619,7 @@
         "variety",
         "world middle east"
       ],
-      "latencyMs": 1803
+      "latencyMs": 1954
     },
     {
       "id": "c6d71255-a5e0-4631-a605-ff9eed2d092c",
@@ -3659,7 +3639,7 @@
         "variety",
         "oldies"
       ],
-      "latencyMs": 43
+      "latencyMs": 124
     },
     {
       "id": "9ded7036-a3d3-47a4-ab4d-da8c9ba2c4d3",
@@ -3678,7 +3658,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 1193
+      "latencyMs": 121
     },
     {
       "id": "de55427f-864f-453b-83e6-caf8f8bfb1a1",
@@ -3699,7 +3679,7 @@
         "dance",
         "remix"
       ],
-      "latencyMs": 1259
+      "latencyMs": 2352
     },
     {
       "id": "860e4b99-6ffe-4b2b-8a24-e103b7a95ace",
@@ -3720,7 +3700,7 @@
         "hits",
         "pop"
       ],
-      "latencyMs": 41
+      "latencyMs": 113
     },
     {
       "id": "bfc08897-31fa-4d40-9a37-a84d5cd4616c",
@@ -3739,7 +3719,7 @@
         "arabic",
         "music"
       ],
-      "latencyMs": 2315
+      "latencyMs": 1702
     },
     {
       "id": "dc0d3b6b-e150-4896-b329-23c250797298",
@@ -3760,7 +3740,7 @@
         "folk",
         "oldies"
       ],
-      "latencyMs": 1780
+      "latencyMs": 1258
     },
     {
       "id": "4816b63c-92a4-4ece-a464-7f16b2b58936",
@@ -3779,7 +3759,7 @@
         "arabic",
         "variety"
       ],
-      "latencyMs": 2045
+      "latencyMs": 1786
     },
     {
       "id": "c19661d7-33a1-450e-ba92-95fa10485446",
@@ -3799,7 +3779,7 @@
         "news",
         "talk"
       ],
-      "latencyMs": 2303
+      "latencyMs": 2073
     },
     {
       "id": "1ee6530c-1890-4fbe-807f-69135a8c6f49",
@@ -3820,7 +3800,7 @@
         "arabic pop",
         "music"
       ],
-      "latencyMs": 3168
+      "latencyMs": 2516
     },
     {
       "id": "3e1a2014-d426-4f74-b237-8c109054911e",
@@ -3841,7 +3821,7 @@
         "bahrain",
         "islam"
       ],
-      "latencyMs": 2382
+      "latencyMs": 2168
     }
   ]
 }
