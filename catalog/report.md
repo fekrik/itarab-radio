@@ -1,11 +1,11 @@
 # iTarab Radio — Station Catalog Verification Report
 
-- **Generated:** 2026-12-16T17:00:01.028Z
+- **Generated:** 2026-12-17T12:48:39.844Z
 - **Mode:** verify-only
 - **Curated flagship stations live:** 22
 - **Total candidates evaluated:** 183
 - **Passed pre-filter (HTTPS + compatible codec + Arabic/MENA):** 183
-- **Live probe passed:** 180
+- **Live probe passed:** 183
 - **Live probe failed:** 0
 - **Final catalog count:** 183
 
@@ -43,44 +43,43 @@
 ## Probe Failure Reasons
 | Reason | Count |
 | :--- | ---: |
-| `http-503` | 3 |
 | `curated:broken-hls-variant` | 1 |
 
 ## Curated & Top Verified Stations
 | Name | Country | Category | Codec | Latency |
 | :--- | :--- | :--- | :--- | ---: |
-| Sout Al Khaleej صوت الخليج | 🇶🇦 Qatar | `tarab` | HLS | 1061ms |
-| Sana’a Radio راديو صنعاء | 🇾🇪 Yemen | `variety` | MP3 | 536ms |
-| Sam FM سام إف إم | 🇾🇪 Yemen | `music` | MP3 | 664ms |
-| Huna Aden FM هنا عدن | 🇾🇪 Yemen | `variety` | MP3 | 521ms |
-| Radio Lana FM راديو لانا | 🇾🇪 Yemen | `music` | MP3 | 1036ms |
-| Afaq FM راديو آفاق | 🇾🇪 Yemen | `variety` | MP3 | 760ms |
-| صوت المقاومة | 🇾🇪 Yemen | `news` | MP3 | 1080ms |
-| MBC FM | 🇸🇦 Saudi Arabia | `music` | HLS | 842ms |
-| MBC Mood | 🇸🇦 Saudi Arabia | `music` | HLS | 1554ms |
-| Panorama FM بانوراما | 🇸🇦 Saudi Arabia | `music` | HLS | 619ms |
-| Al Khaleejiya 100.9 FM الخليجية | 🇦🇪 United Arab Emirates | `music` | MP3 | 2853ms |
-| Qatar Radio إذاعة قطر | 🇶🇦 Qatar | `variety` | HLS | 1118ms |
-| Sky News Arabia Radio | 🇦🇪 United Arab Emirates | `news` | HLS | 981ms |
-| BBC Arabic Radio بي بي سي عربي | 🌍 Pan-Arab / International | `news` | MP3 | 1900ms |
-| Monte Carlo Doualiya مونت كارلو الدولية | 🌍 Pan-Arab / International | `news` | MP3 | 2673ms |
-| Al Jazeera Arabic الجزيرة | 🇶🇦 Qatar | `news` | HLS | 817ms |
-| Nogoum FM نجوم إف إم | 🇪🇬 Egypt | `music` | MP3 | 1398ms |
-| OM Kalthom أم كلثوم | 🇪🇬 Egypt | `tarab` | MP3 | 1431ms |
-| Fairuz فيروز | 🇱🇧 Lebanon | `tarab` | MP3 | 1486ms |
-| Sawt El Ghad صوت الغد | 🇱🇧 Lebanon | `music` | MP3 | 1473ms |
-| Sawt El Ghad - Tarab | 🇵🇸 Palestine | `tarab` | MP3 | 704ms |
-| Mosaique FM Tarab | 🇹🇳 Tunisia | `tarab` | MP3 | 1559ms |
-| Tarab Radio | 🇲🇦 Morocco | `tarab` | MP3 | 1331ms |
-| Fyrozzzz | 🇯🇴 Jordan | `tarab` | MP3 | 88ms |
-| Medi1 Tarab | 🇲🇦 Morocco | `tarab` | MP3 | 804ms |
-| Wa3 Radio وع | 🇱🇧 Lebanon | `tarab` | MP3 | 761ms |
-| Amr Diab Radio | 🇪🇬 Egypt | `music` | MP3 | 1278ms |
-| Only rai | 🇲🇦 Morocco | `music` | MP3 | 1986ms |
-| Diab FM | 🇪🇬 Egypt | `music` | MP3 | 1117ms |
-| Hit Radio Maroc | 🇲🇦 Morocco | `music` | MP3 | 1294ms |
-| SumerFm Iraq | 🇮🇶 Iraq | `music` | MP3 | 238ms |
-| Hala Sabratha | 🇱🇾 Libya | `music` | MP3 | 1446ms |
-| Radio Hits 88.2 Cairo | 🇪🇬 Egypt | `music` | MP3 | 1396ms |
-| Arab Mix FM | 🇪🇬 Egypt | `music` | MP3 | 590ms |
-| Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR | 🇲🇦 Morocco | `music` | MP3 | 600ms |
+| Sout Al Khaleej صوت الخليج | 🇶🇦 Qatar | `tarab` | HLS | 1553ms |
+| Sana’a Radio راديو صنعاء | 🇾🇪 Yemen | `variety` | MP3 | 823ms |
+| Sam FM سام إف إم | 🇾🇪 Yemen | `music` | MP3 | 847ms |
+| Huna Aden FM هنا عدن | 🇾🇪 Yemen | `variety` | MP3 | 632ms |
+| Radio Lana FM راديو لانا | 🇾🇪 Yemen | `music` | MP3 | 1099ms |
+| Afaq FM راديو آفاق | 🇾🇪 Yemen | `variety` | MP3 | 842ms |
+| صوت المقاومة | 🇾🇪 Yemen | `news` | MP3 | 1095ms |
+| MBC FM | 🇸🇦 Saudi Arabia | `music` | HLS | 846ms |
+| MBC Mood | 🇸🇦 Saudi Arabia | `music` | HLS | 1451ms |
+| Panorama FM بانوراما | 🇸🇦 Saudi Arabia | `music` | HLS | 821ms |
+| Al Khaleejiya 100.9 FM الخليجية | 🇦🇪 United Arab Emirates | `music` | MP3 | 2103ms |
+| Qatar Radio إذاعة قطر | 🇶🇦 Qatar | `variety` | HLS | 1537ms |
+| Sky News Arabia Radio | 🇦🇪 United Arab Emirates | `news` | HLS | 1010ms |
+| BBC Arabic Radio بي بي سي عربي | 🌍 Pan-Arab / International | `news` | MP3 | 2076ms |
+| Monte Carlo Doualiya مونت كارلو الدولية | 🌍 Pan-Arab / International | `news` | MP3 | 2558ms |
+| Al Jazeera Arabic الجزيرة | 🇶🇦 Qatar | `news` | HLS | 807ms |
+| Nogoum FM نجوم إف إم | 🇪🇬 Egypt | `music` | MP3 | 1350ms |
+| OM Kalthom أم كلثوم | 🇪🇬 Egypt | `tarab` | MP3 | 1399ms |
+| Fairuz فيروز | 🇱🇧 Lebanon | `tarab` | MP3 | 1386ms |
+| Sawt El Ghad صوت الغد | 🇱🇧 Lebanon | `music` | MP3 | 1325ms |
+| Sawt El Ghad - Tarab | 🇵🇸 Palestine | `tarab` | MP3 | 394ms |
+| Mosaique FM Tarab | 🇹🇳 Tunisia | `tarab` | MP3 | 1624ms |
+| Tarab Radio | 🇲🇦 Morocco | `tarab` | MP3 | 1625ms |
+| Fyrozzzz | 🇯🇴 Jordan | `tarab` | MP3 | 225ms |
+| Medi1 Tarab | 🇲🇦 Morocco | `tarab` | MP3 | 832ms |
+| Wa3 Radio وع | 🇱🇧 Lebanon | `tarab` | MP3 | 1184ms |
+| Amr Diab Radio | 🇪🇬 Egypt | `music` | MP3 | 1467ms |
+| Only rai | 🇲🇦 Morocco | `music` | MP3 | 2218ms |
+| Diab FM | 🇪🇬 Egypt | `music` | MP3 | 1517ms |
+| Hit Radio Maroc | 🇲🇦 Morocco | `music` | MP3 | 1617ms |
+| SumerFm Iraq | 🇮🇶 Iraq | `music` | MP3 | 247ms |
+| Hala Sabratha | 🇱🇾 Libya | `music` | MP3 | 1796ms |
+| Radio Hits 88.2 Cairo | 🇪🇬 Egypt | `music` | MP3 | 2506ms |
+| Arab Mix FM | 🇪🇬 Egypt | `music` | MP3 | 1121ms |
+| Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR | 🇲🇦 Morocco | `music` | MP3 | 1139ms |
